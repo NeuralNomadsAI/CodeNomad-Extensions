@@ -1,0 +1,18 @@
+{
+  "id": "neuralnomads.design",
+  "name": "Design",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "author": "NeuralNomadsAI",
+  "license": "MIT",
+  "repository": "https://github.com/NeuralNomadsAI/CodeNomad-Extensions",
+  "permissions": [
+    "session.context",
+    "session.images.read",
+    "session.images.prompts",
+    "composer.prefill",
+    "images.conversation",
+    "opencode.designAgent",
+    "panel.preferences"
+  ]
+}

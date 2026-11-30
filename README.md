@@ -152,3 +152,9 @@ and order. No CodeNomad checkout or npm dependencies are required.
 Repository and demo code: MIT. The catalogue is curated by NeuralNomadsAI;
 inclusion is not a guarantee that an approved author can never misbehave. Trust
 the author before installing. Do not pass secrets to addons.
+
+## Rune panel scripts (proof of concept)
+
+`rune/` holds extensions for CodeNomad Rune, the native application. A Rune extension is a Luau script that describes its panel with the application's own elements and reaches it only through `require("@codenomad")`, which holds what the manifest's permissions name. A package is a ZIP of `manifest.json` and its `.luau` modules, with `init.luau` as entry. `rune/catalog.json` lists the published packages with the SHA-256 of their release asset; Rune installs one from **Customize right panel → Extensions**.
+
+`rune/design/` is the Design light table written this way.
