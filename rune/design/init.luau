@@ -212,8 +212,8 @@ local function heading(text)
 	return ui.text(text, { weight = "semibold", size = 13 })
 end
 local function note(key)
-	return ui.col({ key = "note-" .. key, w = "full", pad = 8, border = "border", fill = "inset", role = "note" }, {
-		ui.text(say(key), { size = 12 }),
+	return ui.col({ key = "note-" .. key, w = "full", pad = 8, border = "border", fill = "inset" }, {
+		ui.text(say(key), { size = 12, maxLines = 8 }),
 	})
 end
 local function buttons(children)

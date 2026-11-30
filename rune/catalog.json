@@ -5,7 +5,7 @@
       "manifest": {
         "id": "neuralnomads.design",
         "name": "Design",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "apiVersion": 1,
         "author": "NeuralNomadsAI",
         "license": "MIT",
@@ -21,10 +21,10 @@
         ]
       },
       "description": "Light table for the images the Design agent creates in the Images conversation. Proof of concept of a panel written in Luau for CodeNomad Rune.",
-      "digest": "c51e637dd1ffcb4ae7ec8995af71cf78a9df32150cc11cdb065180b0c2ba49d9",
+      "digest": "fe41399853333fa0150c41a99025416e4482728263612b067f9ba350da177f54",
       "release": {
-        "tag": "rune-design-v0.1.0",
-        "asset": "neuralnomads.design-0.1.0-rune.zip"
+        "tag": "rune-design-v0.1.1",
+        "asset": "neuralnomads.design-0.1.1-rune.zip"
       }
     }
   ]
