@@ -48,6 +48,9 @@ local function say(key, vars)
 		return if value ~= nil then tostring(value) else nil
 	end))
 end
+local function countImages(count)
+	return say(if count == 1 then "imageCount.one" else "imageCount.other", { count = count })
+end
 local function word(group, id)
 	return (words[group] and words[group][id]) or locales.en[group][id]
 end
@@ -243,7 +246,7 @@ local function card()
 		}) }
 	elseif conv.lookup == "found" then
 		local date = when(conv.lastUsed, "date")
-		local line = if conv.imageCount == nil then say("foundNoCount", { date = date }) else say("found", { count = conv.imageCount, date = date })
+		local line = if conv.imageCount == nil then say("foundNoCount", { date = date }) else say("found", { images = countImages(conv.imageCount), date = date })
 		body = { ui.text(line, { size = 12 }), buttons({ ui.button(say("open"), { onPress = function() openConversation("open") end }), startNew }) }
 	else
 		body = { ui.text(say("s1u"), { size = 12 }), buttons({ ui.button(say("retryCheck"), { onPress = refreshStatus }) }) }
@@ -486,7 +489,7 @@ local function series()
 			table.insert(tiles, tile(entry))
 		end
 		table.insert(sections, ui.col({ key = "series-" .. tostring(id), w = "full", gap = 6 }, {
-			muted(say("series", { time = when(group[1].time, "medium") }) .. " · " .. say("imageCount", { count = #group })),
+			muted(say("series", { time = when(group[1].time, "medium") }) .. " · " .. countImages(#group)),
 			ui.box({ w = "full", cols = 3, gap = 8 }, tiles),
 		}))
 	end
@@ -573,7 +576,7 @@ local function render()
 		ui.col({ key = "table", w = "full", gap = 8 }, {
 			ui.row({ w = "full", gap = 8, align = "center" }, {
 				heading(say("gallery")),
-				if #list > 0 then muted(say("imageCount", { count = #list })) else nil,
+				if #list > 0 then muted(countImages(#list)) else nil,
 				ui.spacer(),
 				ui.button((if comparing then "✓ " else "") .. say("compare"), { onPress = function()
 					comparing = not comparing
