@@ -5,7 +5,7 @@
       "manifest": {
         "id": "neuralnomads.design",
         "name": "Design",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "apiVersion": 1,
         "author": "NeuralNomadsAI",
         "license": "MIT",
@@ -20,11 +20,11 @@
           "panel.preferences"
         ]
       },
-      "description": "Light table for the images the Design agent creates in the Images conversation. Proof of concept of a panel written in Luau for CodeNomad Rune.",
-      "digest": "fe41399853333fa0150c41a99025416e4482728263612b067f9ba350da177f54",
+      "description": "Light table for the images the Design agent creates in the Images conversation. Panel written in JavaScript (PsychoScript) for CodeNomad Rune.",
+      "digest": "afe76af3ab3da97325e4524efc307481e4886173c9089552772a99f3d6a59666",
       "release": {
-        "tag": "rune-design-v0.1.1",
-        "asset": "neuralnomads.design-0.1.1-rune.zip"
+        "tag": "rune-design-v0.1.2",
+        "asset": "neuralnomads.design-0.1.2-rune.zip"
       }
     }
   ]

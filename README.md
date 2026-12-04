@@ -155,6 +155,6 @@ the author before installing. Do not pass secrets to addons.
 
 ## Rune panel scripts (proof of concept)
 
-`rune/` holds extensions for CodeNomad Rune, the native application. A Rune extension is a Luau script that describes its panel with the application's own elements and reaches it only through `require("@codenomad")`, which holds what the manifest's permissions name. A package is a ZIP of `manifest.json` and its `.luau` modules, with `init.luau` as entry. `rune/catalog.json` lists the published packages with the SHA-256 of their release asset; Rune installs one from **Customize right panel → Extensions**.
+`rune/` holds extensions for CodeNomad Rune, the native application. A Rune extension is a PsychoScript (JavaScript/TypeScript) script that describes its panel with the application's own elements and reaches it only through `require("@codenomad")`, which holds what the manifest's permissions name. A package is a ZIP of `manifest.json` and its script/JSON modules, with `init.js` (or `init.ts`/`init.jsx`/`init.tsx`) as entry. `rune/catalog.json` lists the published packages with the SHA-256 of their release asset; Rune installs one from **Customize right panel → Extensions**.
 
 `rune/design/` is the Design light table written this way.
